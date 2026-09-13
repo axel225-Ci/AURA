@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    
+    /* Default dark theme tokens */
+    --color-bg-canvas: #0b0a08;
+    --color-bg-surface: #14110e;
+    --color-bg-card: #181511;
+    --color-text-main: #f4eee6;
+    --color-text-muted: #a89e90;
+    --color-border: #2d251d;
+    --color-gold: #d4af37;
+  }
+
+  html.light {
+    /* Refined Luxury Ivory / Sand Light Theme tokens */
+    --color-bg-canvas: #fbf8f2;
+    --color-bg-surface: #f3ede2;
+    --color-bg-card: #ffffff;
+    --color-text-main: #1d1814;
+    --color-text-muted: #5e5346;
+    --color-border: #e2d7c7;
+    --color-gold: #b38210;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-canvas);
+    color: var(--color-text-main);
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Heat wave distortion effect */
+.heat-wave-fx {
+  filter: url(#heat-distortion);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold);
+}
+
+/* Grain texture overlay */
+.bg-noise {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Smooth organic floating keyframes */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1deg);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+@keyframes pulseWarm {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.08);
+  }
+}
+
+.animate-warm-pulse {
+  animation: pulseWarm 4s ease-in-out infinite;
+}

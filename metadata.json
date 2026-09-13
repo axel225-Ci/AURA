@@ -1,0 +1,6 @@
+{
+  "name": "AURA — Théâtre Culinaire",
+  "description": "Haute gastronomie ivoirienne et théâtre sensoriel à Abidjan. Devise 'Union, Discipline, Travail', créations d'exception et mise en scène théâtrale par le Chef Kouassi Yao.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
